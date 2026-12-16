@@ -42,8 +42,3 @@ I've spent 8+ years making sure software works before users find out it doesn't.
 | [**desafio-appium**](https://github.com/larissagcardoso/desafio-appium) | Mobile automation with Appium |
 | [**android-teste-espresso**](https://github.com/larissagcardoso/android-teste-espresso) | Native Android UI tests with Espresso |
 | [**desafio-api-restsharp**](https://github.com/larissagcardoso/desafio-api-restsharp) | REST API automation with RestSharp and C# |
-
-## 📫 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/larissa-cardoso-525a2792/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=maildotru&logoColor=white)](mailto:larissagabrieli13@hotmail.com)
