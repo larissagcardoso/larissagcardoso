@@ -2,10 +2,10 @@
 
 **Senior QA Engineer** at CI&T · Belo Horizonte, Brazil 🇧🇷 · Remote
 
-I've spent 8+ years making sure software works before users find out it doesn't. My focus is **test automation for mobile, web and APIs**, and I'm increasingly working on **AI in QA**: I use coding agents like Claude Code and Cursor to fix and maintain test suites, and I write **evals to test AI agents themselves**.
+I've spent 8+ years making sure software works before users find out it doesn't. My focus is **test automation for mobile, web and APIs**. I use coding agents like Claude Code and Cursor to fix and maintain test suites, and I'm currently studying **how to test AI agents themselves** with evals.
 
 - 🔭 Currently: Android automation (Appium + Espresso) on international projects
-- 🤖 Exploring: testing non-deterministic systems with LLM-as-judge and pass-rate evals
+- 📚 Learning: testing non-deterministic systems with LLM-as-judge and pass-rate evals
 - 🎓 ISTQB CTAL-TAE · CTAL-TA · CTFL · CTFL-AT · Claude Certified Developer
 - 🎮 Fun fact: I love playing FIFA
 
