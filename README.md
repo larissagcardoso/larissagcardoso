@@ -33,6 +33,7 @@ I've spent 8+ years making sure software works before users find out it doesn't.
 
 | Project | What it shows |
 |---|---|
+| [**ai-agent-evals**](https://github.com/larissagcardoso/ai-agent-evals) | Testing an AI support agent: deterministic checks, LLM-as-judge, pass rates over repeated runs, and a calibration set to test the judge itself |
 | [**hands-on-playwright**](https://github.com/larissagcardoso/hands-on-playwright) | E2E web automation with Playwright and TypeScript |
 | [**single-bet-placement-qa**](https://github.com/larissagcardoso/single-bet-placement-qa) | QA project in Python |
 | [**desafio-appium**](https://github.com/larissagcardoso/desafio-appium) | Mobile automation with Appium |
