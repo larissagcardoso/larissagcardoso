@@ -1,5 +1,8 @@
 # Hi, I'm Larissa 👋
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Larissa_Cardoso-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/larissa-cardoso-525a2792/)
+[![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:larissagabrieli13@hotmail.com)
+
 **Senior QA Engineer** at CI&T · Belo Horizonte, Brazil 🇧🇷 · Remote
 
 I've spent 8+ years making sure software works before users find out it doesn't. My focus is **test automation for mobile, web and APIs**. I use coding agents like Claude Code and Cursor to fix and maintain test suites, and I'm currently studying **how to test AI agents themselves** with evals.
